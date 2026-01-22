@@ -1,0 +1,28 @@
+{
+  "name": "moneyapp",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/icon": "^2.2.1",
+    "@pinia/nuxt": "^0.11.3",
+    "@vueuse/components": "^14.1.0",
+    "@vueuse/core": "^14.1.0",
+    "nuxt": "^4.2.2",
+    "nuxt-toast": "^1.4.0",
+    "pinia": "^3.0.4",
+    "uuid": "^13.0.0",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.4",
+    "vue3-touch-events": "^5.0.15"
+  },
+  "devDependencies": {
+    "sass-embedded": "^1.97.2"
+  }
+}

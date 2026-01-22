@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#__nuxt,
+#__nuxt > div {
+    height: 100%;
+}
+
+#__nuxt > div {
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    padding:0 15px;
+    margin: 0 auto;
+}
+
+.list-reset {
+  list-style: none; /* Removes bullets/numbers */
+  margin: 0;         /* Removes default browser margin */
+  padding: 0;        /* Removes default browser padding */
+}
+.btn-reset {
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  /* Optional: for more thorough resets */
+  /* all: unset; */
+}
