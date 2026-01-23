@@ -4,7 +4,7 @@
 
         <div>
             <label for="currency">Currency:</label>
-            <select name="currency" id="currency" v-model="currency" @change="handleChangeCurrency">
+            <select name="currency" id="currency" v-model="entriesStore.currency" @change="handleChangeCurrency">
                 <option value="$" selected="">$</option>
                 <option value="€">€</option>
                 <option value="₴">₴</option>
@@ -17,11 +17,8 @@
 import { useEntriesStore } from '../../stores/EntriesStore';
 
 const entriesStore = useEntriesStore();
-const currency = ref(entriesStore.currency);
 
 const handleChangeCurrency = (e) => {
-    currency.value = e.target.value;
-
     entriesStore.changeCurrency(currency.value)
 }
 </script>
