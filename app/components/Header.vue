@@ -3,7 +3,8 @@
         <div class="container">
             <div class="header__inner">
                 <button class="header__toggler btn-reset" @click="generalStore.toggleNav">
-                    <Icon name="tabler:menu-2" style="color: white" size="24" />
+                    <Icon v-if="generalStore.isNavExpanded" name="mdi:close" style="color: white" size="24" />
+                    <Icon v-else name="tabler:menu-2" style="color: white" size="24" />
                 </button>
                 <NuxtLink to="/" class="header__logo">Money app</NuxtLink>
             </div>
